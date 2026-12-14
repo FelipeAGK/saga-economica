@@ -25,6 +25,9 @@ datos_nota = 'Una fila por país: deuda pública bruta y balance primario del go
 #  5. La meta de la reforma remite al capítulo que modifica la regla fiscal (ponencia del 2-dic,
 #     art. 72: ancla 55 %, límite 71 %, metas de balance primario, diez años). Redacción de Claude.
 #  6. «mes y medio».  7. «intereses de la deuda».  8. El título se mantiene.  9. Tres erratas.
+# Foto (14-dic, 12:08): juan-jose-echavarria.jpg, enviada y autorizada por Echavarría, según Felipe, que la
+# pasó por chat; recorte y reducción a 1200 px de Saga. El archivo original se llama como una descarga de Flickr.
+# Crédito en el pie, por decisión de Felipe (14-dic, 12:20): «Foto tomada del archivo del Banco de la República».
 # Gráfica: saga_svg.py, función barras_pares (nueva). Video embebido con el shortcode `video` (nuevo).
 
 [ficha]
@@ -50,6 +53,8 @@ Para muchos expertos, cualquiera de esas cifras es "explosiva", pero a los pares
 ![Deuda pública bruta y balance primario de Estados Unidos, Bolivia, Brasil, Argentina, México, Colombia, Chile y Perú como porcentaje del PIB, proyección para 2026](deuda-y-balance-primario-2026.svg "Colombia debe menos que Estados Unidos, Bolivia o Brasil, pero su déficit primario es mayor que el de sus pares de la región, salvo Bolivia. Fuente: [FMI, octubre de 2026](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO).")
 
 "Y, ¿qué es un déficit? Que nos gastamos más de lo que tenemos, más de lo que recaudamos. Como en una familia en la que los ingresos son más bajos que los gastos y hay que hacer algo. Al principio, uno dice 'bueno, yo sobrevivo un tiempo, yo voy al banco, pido una plata porque estoy gastando más de lo que tengo de ingresos', por ejemplo, porque un miembro de la familia se quedó desempleado un tiempo", explica el investigador.
+
+![Juan José Echavarría habla ante un micrófono en una rueda de prensa del Banco de la República](juan-jose-echavarria.jpg#angosta "Juan José Echavarría, investigador asociado de Fedesarrollo y exgerente general del Banco de la República. Foto tomada del archivo del Banco de la República.")
 
 Pero también advierte de las consecuencias: "Y entonces o consigue empleo el miembro de la familia o hay que ajustarse, y bueno, este año no me ajusto y todos los bancos me dicen 'está bien, pero el entrante le cobro un poquito más de intereses', y cada vez más, hasta que el banco le deja de prestar. Y en ese momento la familia se ajusta de todas formas, porque nadie me está prestando. Esas son las famosas crisis de América Latina que Colombia no conoce. Y como no conocemos, es difícil de explicarlo a la gente".
 
