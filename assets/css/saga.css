@@ -598,3 +598,6 @@ a.indicador:hover .indicador__nombre { color: var(--lavanda); }
 .suscribir { margin: 18px 0 26px; }
 .suscribir__marco { display: block; width: 100%; max-width: 480px; height: 320px; border: 1px solid var(--linea); background: #fff; }
 .suscribir__alterno { margin: 8px 0 0; font-size: .9rem; color: var(--tinta-4); }
+
+/* video dentro del texto de una pieza (shortcode `video`): aire arriba y abajo */
+.prosa > .video__marco { margin: 28px 0 14px; }

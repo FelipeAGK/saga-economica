@@ -1,0 +1,22 @@
+{{- /* Video de YouTube dentro del texto de una pieza (dominio sin cookies), con el mismo marco
+       de la sección Video. Uso:
+         {{< video "ID" >}}                      → 16:9, con el título de la página
+         {{< video "ID" "Título del video" >}}   → 16:9, con ese título (accesibilidad)
+         {{< video id="ID" titulo="…" formato="vertical" >}} → 9:16 */ -}}
+{{- $id := "" }}{{ $titulo := .Page.Title }}{{ $vertical := false }}
+{{- if .IsNamedParams }}
+  {{- $id = .Get "id" }}{{ with .Get "titulo" }}{{ $titulo = . }}{{ end }}{{ $vertical = eq (.Get "formato") "vertical" }}
+{{- else }}
+  {{- $id = .Get 0 }}{{ with .Get 1 }}{{ $titulo = . }}{{ end }}
+{{- end }}
+{{- if not $id }}{{ errorf "video: falta el id de YouTube (%s)" .Position }}{{ end }}
+<div class="video__marco{{ if $vertical }} video__marco--vertical{{ end }}">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/{{ $id }}?rel=0&amp;hl=es"
+    title="{{ $titulo }}"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen></iframe>
+</div>
+{{- /**/ -}}

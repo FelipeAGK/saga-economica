@@ -37,7 +37,7 @@ removePathAccents = true
   [params.redes]
     instagram = 'https://www.instagram.com/sagaeconomica/'
     tiktok = 'https://www.tiktok.com/@saga_economica'
-    youtube = 'https://www.youtube.com/@angelicamgomezb'
+    youtube = 'https://www.youtube.com/channel/UC3sVlJ7vpiMRQEgpw8CN2GQ'   # canal «Saga Económica» (@LaSagaEconómica), desde el 14-dic-2026; antes, el de Angélica
     substack = 'https://substack.com/@angelicamgomez'
 
 [taxonomies]
